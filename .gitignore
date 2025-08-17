@@ -1,0 +1,35 @@
+Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+
+Environments
+venv/
+.venv/
+env/
+ENV/
+
+OS
+.DS_Store
+Thumbs.db
+
+Streamlit
+.streamlit/
+
+Data outputs (keep sample JSON only)
+data/outputs/*.json
+!data/outputs/sample_session.json
+
+Models / large artifacts
+models/
+*.onnx
+
+Jupyter
+.ipynb_checkpoints/
+
+Logs
+logs/
+*.log
